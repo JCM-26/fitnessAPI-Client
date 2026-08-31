@@ -55,12 +55,12 @@ async function handleSubmit() {
             v-model="form.password"
             type="password"
             autocomplete="current-password"
-            placeholder="\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022"
+            placeholder="Password"
           />
         </div>
 
         <button type="submit" class="btn btn-primary auth__submit" :disabled="loading">
-          {{ loading ? 'Logging in\u2026' : 'Log in' }}
+          {{ loading ? 'Logging in' : 'Log in' }}
         </button>
       </form>
 
