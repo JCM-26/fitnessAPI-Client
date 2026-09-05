@@ -24,7 +24,8 @@ export const notyf = new Notyf({
  * Pull the most useful message out of an axios error and show it.
  */
 export function notifyError(error, fallback = 'Something went wrong. Try again.') {
-  const message = error?.response?.data?.message || error?.message || fallback
+  // const message = error?.response?.data?.message || error?.message || fallback
+  const message = error?.response?.data?.error || error?.response?.data?.message || error?.message || fallback
   notyf.error(message)
 }
 
